@@ -2,6 +2,13 @@
 
 A Java-based Model Context Protocol (MCP) server implementation that provides keyword search capabilities for AI agents. This project demonstrates how to build custom MCP tools and integrate them with AI agents for file analysis and content discovery.
 
+## Chapters of Contents
+- [Introduction](00-introduction.md)
+- [Setup](00-setup.md)
+- Chapter 1: MCP Transport Layer - The Foundation: 
+  - [Overview](chapters/01-overview.md)
+  - [Instructions](chapters/01-instructions.md)
+  
 ## Overview
 
 This workshop project implements:
