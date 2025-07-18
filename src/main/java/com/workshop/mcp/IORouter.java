@@ -40,25 +40,6 @@ public class IORouter implements Router {
     private void process(JsonRpcRequest message) {
         UniqueKeys uniqueKey = UniqueKeys.fromValue(message.method());
         switch (uniqueKey) {
-            case INITIALIZE -> {
-                InitializeParams initializeParams = deserializer.deserializeParams(message, InitializeParams.class);
-                ClientCapabilities clientCapabilities = initializeParams.capabilities();
-                if (clientCapabilities.roots() != null) {
-                    hasRoots = true;
-                }
-                if (clientCapabilities.sampling() != null) {
-                    hasSampling = true;
-                }
-                InitializeResultBuilder builder = InitializeResultBuilder
-                        .builder()
-                        .withProtocolVersion(initializeParams.protocolVersion())
-                        .withDefaultCapabilities()
-                        .withDefaultServerInfo();
-                success(message.id(), builder.build());
-            }
-            case PING -> {
-                success(message.id(), new Object());
-            }
             default -> logger.log("Unhandled RpcRequest method: " + uniqueKey + " for message: " + message);
         }
     }
