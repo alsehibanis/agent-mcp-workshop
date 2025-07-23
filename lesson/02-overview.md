@@ -1,9 +1,9 @@
 # Model Context Protocol (MCP) - Key Points Review
 
 ## Message Diagram Walkthrough
-- [High-level class diagram illustrates key MCP components](02-message-class-diagram.md)
-- [Message flow diagram](02-mcp-message-flow.md)
-- [JSON Message flow diagram](02-mcp-json-communication-flow-diagram.md)
+- [High-level class diagram illustrates key MCP components](02-message-class-diagram.mermaid)
+- [Message flow diagram](02-mcp-message-flow.mermaid)
+- [JSON Message flow diagram](02-mcp-json-communication-flow-diagram.mermaid)
 
 ## JSON-RPC 2.0 Foundation
 
